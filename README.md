@@ -51,5 +51,7 @@ The system detects the user's face and predicts the corresponding emotion in rea
 
 ## 👩‍💻 Author
 **Moulya GN**
+**Likhitha HH**
+**Sahana CY**
 
 ## Just follow☝️ me and Star⭐ my repository 
