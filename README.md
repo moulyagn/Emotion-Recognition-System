@@ -1,38 +1,55 @@
-##  Emotion😂😥😡😱 Recognition system [![](https://img.shields.io/github/license/sourcerer-io/hall-of-fame.svg)](https://github.com/Spidy20/Emotion_recognition_system/blob/master/LICENSE)
+# 😊 Emotion Recognition System
 
-### Sourcerer
-<a href="https://sourcerer.io/spidy20"><img src="https://avatars2.githubusercontent.com/u/42056100?v=4" height="50px" width="50px" alt=""/></a>
+An AI-powered Emotion Recognition System that detects human facial emotions using Deep Learning and Computer Vision.
 
-### Code Requirements
-- Tensorflow
-  Installation code:- `pip install tensorflow`
-- Download my repository
-- Own Expression dataset(Note: You can downlaod expression images from google, or you can record your video make diffrent expression ,and
-  converts into Grayscale images(For more accurate prediction))
+## 📌 Features
+- Detects emotions from facial images
+- Real-time emotion recognition using webcam
+- Face detection using Haar Cascade Classifier
+- Deep Learning model for emotion classification
+- Supports multiple emotions such as Happy, Sad, Angry, Surprise, Fear, Neutral, and Disgust
 
+## 🛠️ Technologies Used
+- Python
+- TensorFlow / Keras
+- OpenCV
+- NumPy
 
-### What steps you have to follow??
-- Download my repository 
-- Make `Images` folder in your project ,make subfolder for emotions like Happy,sad,Angry.
-- Put `Face_crop.py` & `haarcascade_frontalface_alt.xml` in every type of image folder,ex : put this program in "happy' image folder and 
-  run this program it will detect faces from images and convert it into grayscale and make a new images in same folder.
-- After that you have to create model, for that copy code from code.txt file and open CMD in your project folder and paste it & enter
-- It will take training aaround 20-25 minutes so keep patience.
-- After training it will create two files `retrained_graph.pb` & `retrained_labels.txt`
-- Now run `recognition_webcam.py`.
-- If you want to fetch video from your mobile cam than use `android_recognition.py`,but you have to install IPWebcam app in your system
-  and replace your server URL with my URL
-- That's all 
+## 📂 Project Structure
+```
+Emotion_recognition_system/
+│── android_recognition.py
+│── recognition_webcam.py
+│── Face_crop.py
+│── retrain.py
+│── haarcascade_frontalface_default.xml
+│── README.md
+```
 
-### How it works? See:)
+## 🚀 Installation
 
-<img src="https://github.com/Spidy20/Emotion_recognition_system/blob/master/Emotion_recognition.gif">
+Clone the repository:
 
-### Notes
-- It will require high processing power(I have 8 GB RAM & 2 GB GC)
-- If you think it will recognise expression just like humans,than leave it ,its not possible.
-- Download 300 Images for every expression(you can use batch downloader)
-- Noisy image can reduce your accuracy so quality of images matter.
+```bash
+git clone https://github.com/moulyagn/miniproject.git
+```
 
+Install dependencies:
+
+```bash
+pip install tensorflow opencv-python numpy
+```
+
+Run the application:
+
+```bash
+python recognition_webcam.py
+```
+
+## 📸 Output
+The system detects the user's face and predicts the corresponding emotion in real time.
+
+## 👩‍💻 Author
+**Moulya GN**
 
 ## Just follow☝️ me and Star⭐ my repository 
