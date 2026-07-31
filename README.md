@@ -50,8 +50,8 @@ python recognition_webcam.py
 The system detects the user's face and predicts the corresponding emotion in real time.
 
 ## 👩‍💻 Author
-**Moulya GN**
-**Likhitha HH**
+**Moulya GN**<br>
+**Likhitha HH**<br>
 **Sahana CY**
 
 ## Just follow☝️ me and Star⭐ my repository 
